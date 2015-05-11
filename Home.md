@@ -11,4 +11,5 @@ Displays player info.
 Lists all players that are on server and have permissions granted.
 ##### specone.py 
 Spectates one random player and after that sets teamsize if teams are even.
-##### autofriend.py Befriends all ppl above certain elo limit after they have completed the game. Invite cmnd to invite all friends that are online to server.
+##### autofriend.py 
+Befriends all ppl above certain elo limit after they have completed the game. Invite cmnd to invite all friends that are online to server.
