@@ -1,6 +1,6 @@
 Welcome to the WalkerY minqlbot-plugins wiki!
 
-Plugins developed so far: 
+# Plugins
 ##### emptyactions.py
 Performs actions when server is empty.
 ##### auto_permission.py
