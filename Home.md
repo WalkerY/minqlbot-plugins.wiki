@@ -1,5 +1,7 @@
 Welcome to the WalkerY minqlbot-plugins wiki!
 
+You can download plugins here: [Plugins - development branch](https://github.com/WalkerY/minqlbot-plugins/tree/develop/plugins)
+
 # Plugins
 ##### emptyactions.py
 Performs actions when server is empty.
