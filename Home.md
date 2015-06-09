@@ -1,6 +1,9 @@
 Welcome to the WalkerY minqlbot-plugins wiki!
 
 You can download plugins here: [Plugins - development branch](https://github.com/WalkerY/minqlbot-plugins/tree/develop/plugins). Please choose a branch with a name of a plugin you want to download.
+
+On the right side you can also find FAQ link in menu.
+
 # Plugins
 Plugins were tested only on Clan Arena server.
 I have written so far the following plugins:
