@@ -6,6 +6,7 @@ Plugins were tested only on Clan Arena server.
 I have written so far the following plugins:
 ##### floodprotect.py
 Bans players for 1 hour (configurable) that are spamming server with bot commands, chat messages or votes.
+Prevents threat of kicking bot by overwhelming it with commands and vote kicking it on servers where bot is not server-owner.
 ##### unloadall.py
 Provides !unloadall and !loadall commands to 'pause' bot. There is also auto-enable and auto-disable functionality when bot looses or gets op status on server - designed for bot accounts that are not server-owners.
 ##### queueinfo.py
