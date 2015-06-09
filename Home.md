@@ -5,6 +5,12 @@ You can download plugins here: [Plugins - development branch](https://github.com
 # Plugins
 ##### ququeinfo.py
 Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status.
+##### autobalance.py
+Automatic balance of teams on Game Countdown - designed for CA.
+##### autospec.py
+Automatic specing of players with last to connect first to spec order with configurable exceptions.
+##### readypls.py
+Displays pls. ready msg during warmup phase of game to remind ppl to press F3.
 ##### emptyactions.py
 Performs actions when server is empty.
 ##### auto_permission.py
