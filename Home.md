@@ -1,14 +1,16 @@
 Welcome to the WalkerY minqlbot-plugins wiki!
 
-You can download plugins here: [Plugins - development branch](https://github.com/WalkerY/minqlbot-plugins/tree/develop/plugins)
+You can download plugins here: [Plugins - development branch](https://github.com/WalkerY/minqlbot-plugins/tree/develop/plugins). Please choose a branch with a name of a plugin you want to download.
 
 # Plugins
+##### ququeinfo.py
+Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status.
 ##### emptyactions.py
 Performs actions when server is empty.
 ##### auto_permission.py
 Automatically grant players permission based on how many games they completed on server.
 ##### player_info.py
-Displays player info.
+Displays player info (total games, quit frequency etc.).
 ##### listperms.py 
 Lists all players that are on server and have permissions granted.
 ##### specone.py 
