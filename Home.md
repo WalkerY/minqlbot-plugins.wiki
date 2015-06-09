@@ -15,9 +15,9 @@ I have written so far the following plugins:
 1. **unloadall.py**
 
     Provides !unloadall and !loadall commands to 'pause' bot. There is also auto-enable and auto-disable functionality when bot looses or gets op status on server - designed for bot accounts that are not server-owners.
-1. **1. [QueueInfo] (QueueInfo)**
+1. **queueinfo.py**
 
-    Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status.
+    Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status. More info: [QueueInfo] (QueueInfo)
 1. **autobalance.py**
 
     Automatic balance of teams on Game Countdown - designed for CA.
