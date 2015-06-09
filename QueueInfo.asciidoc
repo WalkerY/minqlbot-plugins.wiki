@@ -1,4 +1,3 @@
-
 <WalkerXX> its in development, so it's not fully configurable via config file yet
 <WalkerXX> but defaults are ok imo
 <WalkerXX> zelda, important thing to understand is that players in queue are the 'waiting players'
