@@ -9,7 +9,7 @@ Bans players for 1 hour (configurable) that are spamming server with bot command
 Prevents threat of kicking bot by overwhelming it with commands and vote kicking it on servers where bot is not server-owner.
 ##### unloadall.py
 Provides !unloadall and !loadall commands to 'pause' bot. There is also auto-enable and auto-disable functionality when bot looses or gets op status on server - designed for bot accounts that are not server-owners.
-##### QueueInfo (queueinfo.py)
+##### [QueueInfo] (/QueueInfo/)
 Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status.
 ##### autobalance.py
 Automatic balance of teams on Game Countdown - designed for CA.
