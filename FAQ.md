@@ -1,4 +1,4 @@
-### 1. How to kick by number of games played or add exception list for new accounts
+### 1. How to kick by number of games played or add exception list for my friends
 
 In file **plugins/qlprofile/qlprofile.py** you need to have sth like:
 
