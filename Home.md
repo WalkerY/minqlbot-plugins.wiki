@@ -8,7 +8,7 @@ I have written so far the following plugins:
 Bans players for 1 hour (configurable) that are spamming server with bot commands, chat messages or votes.
 ##### unloadall.py
 Provides !unloadall and !loadall commands to 'pause' bot. There is also auto-enable and auto-disable functionality when bot looses or gets op status on server - designed for bot accounts that are not server-owners.
-##### ququeinfo.py
+##### queueinfo.py
 Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status.
 ##### autobalance.py
 Automatic balance of teams on Game Countdown - designed for CA.
