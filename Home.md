@@ -50,4 +50,4 @@ I have written so far the following plugins:
     Spectates one random player and after that sets teamsize if teams are even.
 1. **autofriend.py**
 
-    Befriends all ppl above certain elo limit after they have completed the game. Invite cmnd to invite all friends that are online to server.
+    Bot account befriends all ppl above certain elo limit after they have completed the game. Invite cmnd to invite all bot account friends that are online to server.
