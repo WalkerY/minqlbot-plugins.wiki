@@ -36,7 +36,7 @@ and waiting time is not reset, if you don't like their afking - kick them.
 
 <WalkerXX> which can be changed in file as well
 
-<WalkerXX> --those that left and still in queue are marked black--, those that are in teams but havent played for 4 
+<WalkerXX> ~~those that left and still in queue are marked black~~, those that are in teams but havent played for 4 
 minutes are in green
 
 <WalkerXX> also there is a * symbol by their waiting time
