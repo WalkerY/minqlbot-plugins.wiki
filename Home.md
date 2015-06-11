@@ -20,7 +20,7 @@ I have written so far the following plugins:
     Designed for typical Clan Arena. It's a waiting queue for players that displays order, waiting time and afk status. More info: [QueueInfo] (QueueInfo)
 1. **autobalance.py**
 
-    Automatic balance of teams on Game Countdown - designed for CA.
+    Automatic balance of teams on Game Countdown - designed for CA but may work with other modes. More info: [AutoBalance] (AutoBalance)
 1. **autospec.py**
 
     Automatic specing of players with last to connect first to spec order with configurable exceptions.
