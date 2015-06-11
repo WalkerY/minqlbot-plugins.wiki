@@ -18,6 +18,8 @@ and waiting time is not reset, if you don't like their afking - kick them.
 - queueinfo plugin shares afk/not playing info with 'top' plugin
 
 
+***
+
 <WalkerXX> its in development, so it's not fully configurable via config file yet
 
 <WalkerXX> but defaults are ok imo
@@ -39,3 +41,5 @@ minutes are in green
 
 <WalkerXX> also there is a * symbol by their waiting time
 
+
+***
