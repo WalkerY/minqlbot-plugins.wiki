@@ -35,5 +35,5 @@
 * *total damage with tactical penalty* - total damage player dealt during match. With the exception that for each round player lost and didn't deal at least his average dmg, the average dmg is considered instead of actual dmg dealt for this round as a penalty for the player not to do the dmg he was able to do for sure during that lost round.
 
 ### So what does it mean?
-* *useful damage* - useful dmg shows how much you helped your team in practice and shows overall skill
-* *tactics* - tactics is overall skill minus weapons skill and it shows if you could do better in the particular match by changing tactics with your current weapons skills. Tactics is doing damage at the right time during rounds (as early as possible as much as possible by taking reasonable risks), choosing targets and positioning yourself well in order to maximize chances of winning the round.
+* *useful damage* - useful dmg shows how much you helped your team in practice and reflects your overall skill
+* *tactics* - tactics is overall skill minus weapons skill and it shows if you could do better in the particular match by changing tactics with your current weapons skills. Tactics is doing damage at the right time during rounds (as early as possible as much as possible by taking reasonable risks), choosing targets and positioning yourself well in order to maximize chances of winning the round. Tactics is hugely influenced by ability to work with all members of your team and adjust to opponent.
