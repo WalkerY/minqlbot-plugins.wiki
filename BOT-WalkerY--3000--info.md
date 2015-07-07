@@ -1,3 +1,6 @@
+# IRC Channel
+In case you need more specific information or want to see if bot is working you can join #walkerybot channel on QuakeNet using your irc client or this link: [http://webchat.quakenet.org/?channels=walkerybot&uio=d4](http://webchat.quakenet.org/?channels=walkerybot&uio=d4)
+
 # Rules
 1. There is **no minimum skill rating** to connect to server.
 1. Players with accounts newer than 60 days or with less than 180 games completed are muted and kicked automatically.
