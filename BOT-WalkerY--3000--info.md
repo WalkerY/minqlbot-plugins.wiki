@@ -17,6 +17,7 @@ In case you need more specific information or want to see if bot is working you 
 1. Players that haven't been playing for more than 20 minutes are marked afk automatically.
 1. Players that join teams are marked as playing automatically.
 1. Players that connect to server are marked as playing by default.
+1. When a player that is banned for other reason than having a new account connects to server, he is allowed to talk, sees a message with the reason of ban, but cannot join and is kicked after a few seconds.
 
 ## Commands
 * _!afk_ - mark yourself as not playing
@@ -28,6 +29,8 @@ In case you need more specific information or want to see if bot is working you 
 * _!elo nick_ - show rating of player _nick_
 * _!abort_ - starts abort vote or aborts the game if called by perm 2 player
 * _!myperm_ - shows your permission level
+
+Those are not all the commands available.
 
 ## Undesired situations
 * When QLranks is not working well setting teams will not work properly and top players won't be put into teams.
