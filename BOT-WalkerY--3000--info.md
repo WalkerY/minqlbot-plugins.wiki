@@ -1,5 +1,5 @@
 # IRC Channel
-In case you need more specific information or want to see if bot is working you can join **#walkerybot** channel on QuakeNet using your irc client or this link: [http://webchat.quakenet.org/?channels=walkerybot&uio=d4](http://webchat.quakenet.org/?channels=walkerybot&uio=d4)
+In case you need more specific information or want to see if bot is working you can join **#walkerybot** channel on QuakeNet using your irc client or this link: [http://webchat.quakenet.org/?channels=walkerybot&uio=d4](http://webchat.quakenet.org/?channels=walkerybot&uio=d4). You can check players on server and game status with commands **.players** and **.map**.
 
 # Rules
 1. There is **no minimum skill rating** to connect to server.
