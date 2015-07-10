@@ -27,6 +27,7 @@ In case you need more specific information or want to see if bot is working you 
 * _!selo_ - show ratings of all players on server
 * _!elo nick_ - show rating of player _nick_
 * _!abort_ - starts abort vote or aborts the game if called by perm 2 player
+* _!myperm_ - shows your permission level
 
 ## Undesired situations
 * When QLranks is not working well setting teams will not work properly and top players won't be put into teams.
