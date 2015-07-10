@@ -3,7 +3,7 @@ In case you need more specific information or want to see if bot is working you 
 
 # Rules
 1. There is **no minimum skill rating** to connect to server.
-1. Players with accounts newer than 60 days or with less than 180 games completed are muted and kicked automatically.
+1. Players with accounts newer than 60 days or with less than 180 games completed are muted and kicked automatically. Those players see the message with info why they are going to be kicked.
 1. Players whose quits number on their QL profile from all gametypes and servers is higher than 50% of their total games completed are muted and kicked automatically.
 1. Players who have more quits on this server than 10% of their total number of games on this server after 50 games are permamently banned. If they have played fewer games they are permamently banned if they have more than 5 quits.
 1. Bot during warmup and on game start **chooses players and balances teams automatically**, it creates teams of maximum size 4 and minimum size 1 depending how many players are available. Teams are reset on each 'ready' status change by any player.
