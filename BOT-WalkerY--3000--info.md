@@ -41,7 +41,7 @@ Those are not all the commands available.
 
 ## Useful damage and tactics
 * *useful damage* - damage that player dealt during rounds his team won
-* *tactics* - how much of players damage was useful as a percentage of total damage during match with tactical penalty for lost rounds.
+* *tactics* - how much of players damage was useful as a percentage of his total damage during match with tactical penalty for lost rounds.
 * *total damage with tactical penalty* - total damage player dealt during match. With the exception that for each round player lost and didn't deal at least his average dmg, the average dmg is considered instead of actual dmg dealt for this round as a penalty for the player not to do the dmg he was able to do for sure during that lost round.
 
 ### So what does it mean?
