@@ -1,7 +1,7 @@
 # IRC Channel
 In case you need more specific information or want to see if bot is working you can join **#walkerybot** channel on QuakeNet using your irc client or this link: [http://webchat.quakenet.org/?channels=walkerybot&uio=d4](http://webchat.quakenet.org/?channels=walkerybot&uio=d4). You can check players on server and game status with commands **.players** and **.map**.
 
-# CLAN ARENA SERVER Rules
+# Clan Arena Server Rules
 1. There is **no minimum skill rating** to connect to server.
 1. Players with accounts newer than 60 days or with less than 180 games completed are muted and kicked automatically. Those players see the message with info why they are going to be kicked.
 1. Players whose quits number on their QL profile from all gametypes and servers is higher than 25% of their total games completed are muted and kicked automatically.
