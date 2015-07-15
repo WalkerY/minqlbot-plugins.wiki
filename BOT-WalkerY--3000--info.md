@@ -13,12 +13,13 @@ In case you need more specific information or want to see if bot is working you 
 1. For Flooding/spamming player is auto-banned for 1 hour, if its mid-game it may result in auto-quitban. More than 5 consecutive smileys in seperate lines may be too much if typed fast. Bot is more restrictive in case of spamming bot commands or votes.
 1. Players that leave or spec during game are auto-banned for up to 6666 hours, usually 48 - 900 hours depending on following factors: number of games played on server by a player, was the quit from losing team, scores. It doesn't matter if it was because player lost internet connection.
 1. If sb disconnects or moves to spec during game, its automatically aborted.
-1. Encouraging players to switch server is forbidden.
 1. When 6 players or 66 percent of players are ready during warmup auto-allready timer starts counting and after 45 seconds bot will do auto-allready. Those that won't be ready at that time will be auto-afked.
 1. Players that haven't been playing for more than 20 minutes are marked afk automatically.
 1. Players that join teams are marked as playing automatically.
 1. Players that connect to server are marked as playing by default.
 1. When a player that is banned for other reason than having a new account connects to server, he is allowed to talk, sees a message with the reason of ban, but cannot join and is kicked after a few seconds.
+1. Encouraging players to switch server is forbidden.
+1. Harassing weaker players because of their skills is forbidden.
 
 ## Commands
 * _!afk_ - mark yourself as not playing
