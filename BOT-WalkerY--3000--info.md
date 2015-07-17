@@ -18,7 +18,7 @@ In case you need more specific information or want to see if bot is working you 
 1. Players that join teams are marked as playing automatically.
 1. Players that connect to server are marked as playing by default.
 1. When a player that is banned for other reason than having a new account connects to server, he is allowed to talk, sees a message with the reason of ban, but cannot join and is kicked after a few seconds.
-1. Encouraging players to switch server is forbidden.
+1. Encouraging players to switch server using in-game chat on server is forbidden.
 1. Harassing weaker players because of their skills is forbidden.
 
 ## Commands
