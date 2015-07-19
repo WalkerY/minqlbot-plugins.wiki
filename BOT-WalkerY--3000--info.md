@@ -51,4 +51,4 @@ Those are not all the commands available.
 _It could be improved by taking into consideration that dmg dealt to the stronger target is to some extent more valuable than dmg dealt to weaker opponent, but its impossible with current QL client implementation. Anyway, it's a non-issue if all players represent similar skill._
 
 ### Donations
-If you like the server, bot or plugins I created and would like to support me you can donate with [PayPal]() or with Bitcoins to this address: [1EE2PykGgjfGzyHBwEbDPYUESRn9LjpkzW](bitcoin:1EE2PykGgjfGzyHBwEbDPYUESRn9LjpkzW?label=Donations%20Bot%20WalkerY)
+If you like the server, bot or plugins I created and would like to support me you can donate with [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=walk3rx%40gmail%2ecom&lc=PL&item_name=WalkerX&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest) or with Bitcoins to this address: [1EE2PykGgjfGzyHBwEbDPYUESRn9LjpkzW](bitcoin:1EE2PykGgjfGzyHBwEbDPYUESRn9LjpkzW?label=Donations%20Bot%20WalkerY)
