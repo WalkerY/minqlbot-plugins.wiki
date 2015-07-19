@@ -49,3 +49,6 @@ Those are not all the commands available.
 * *tactics* - tactics is overall skill minus weapons skill and it shows if you could do better in the particular match by changing tactics with your current weapons skills. Tactics is doing damage at the right time during rounds (as early as possible as much as possible by taking reasonable risks), choosing targets and positioning yourself well in order to maximize chances of winning the round. Tactics is hugely influenced by ability to work with all members of your team and adjust to opponent.
 
 _It could be improved by taking into consideration that dmg dealt to the stronger target is to some extent more valuable than dmg dealt to weaker opponent, but its impossible with current QL client implementation. Anyway, it's a non-issue if all players represent similar skill._
+
+### Donations
+If you like the server, bot or plugins I created and would like to support me you can donate with PayPal or to this Bitcoin address: [1EE2PykGgjfGzyHBwEbDPYUESRn9LjpkzW](bitcoin:1EE2PykGgjfGzyHBwEbDPYUESRn9LjpkzW?label=Donations%20Bot%20WalkerY)
